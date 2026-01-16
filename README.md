@@ -1,12 +1,8 @@
-# 🛡️ Security Monitoring Stack
+# Security Monitoring Stack
 
 Stack complète de monitoring cybersécurité pour infrastructures Linux : surveillance des CVEs, gestion des patchs et métriques système en temps réel.
 
-![Vulnx Dashboard](screenshots/vulnx-dashboard.png)
-![PatchMon Dashboard](screenshots/patchmon-dashboard.png)
-![Infrastructure Dashboard](screenshots/infra-dashboard.png)
-
-## 📋 Table des matières
+## Table des matières
 
 - [Présentation](#-présentation)
 - [Architecture](#-architecture)
@@ -98,7 +94,7 @@ Cette stack permet de :
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Prometheus & Node Exporter
 
@@ -471,7 +467,7 @@ patchmon-agent report
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Variables à personnaliser
 
@@ -487,7 +483,7 @@ Avant l'installation, modifiez ces valeurs selon votre environnement :
 
 ---
 
-## 📊 Dashboards Grafana
+## Dashboards Grafana
 
 ### Importer les dashboards
 
@@ -508,7 +504,7 @@ Les fichiers JSON des dashboards sont disponibles dans le dossier [`dashboards/`
 
 ---
 
-## 🤖 Automatisation
+## Automatisation
 
 ### Cron de collecte CVE
 
@@ -541,7 +537,7 @@ fi
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Node Exporter ne remonte pas les métriques
 
@@ -603,7 +599,7 @@ curl -v http://SERVEUR:3100/api/v1/health
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 ### Outils utilisés
 
@@ -625,13 +621,13 @@ curl -v http://SERVEUR:3100/api/v1/health
 
 ---
 
-## 📄 Licence
+## Licence
 
 Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
 
 ---
 
-## 🤝 Contribution
+## Contribution
 
 Les contributions sont les bienvenues ! N'hésitez pas à :
 
@@ -643,7 +639,7 @@ Les contributions sont les bienvenues ! N'hésitez pas à :
 
 ---
 
-## ✨ Remerciements
+## Remerciements
 
 - [IT-Connect](https://www.it-connect.fr/) pour les tutoriels de qualité
 - [ProjectDiscovery](https://projectdiscovery.io/) pour cvemap/Vulnx
@@ -651,4 +647,4 @@ Les contributions sont les bienvenues ! N'hésitez pas à :
 
 ---
 
-**⭐ Si ce projet vous aide, n'hésitez pas à lui donner une étoile !**
+** Si ce projet vous aide, n'hésitez pas à lui donner une étoile !**
