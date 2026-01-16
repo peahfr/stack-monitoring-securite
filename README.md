@@ -20,7 +20,7 @@ Stack complète de monitoring cybersécurité pour infrastructures Linux : surve
 
 ---
 
-## 🎯 Présentation
+## Présentation
 
 Cette stack permet de :
 
@@ -41,7 +41,7 @@ Cette stack permet de :
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -71,7 +71,7 @@ Cette stack permet de :
 
 ---
 
-## 📦 Prérequis
+## Prérequis
 
 ### Serveur Monitoring
 
